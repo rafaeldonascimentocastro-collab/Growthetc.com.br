@@ -198,6 +198,7 @@ html { scroll-padding-top: 160px; }
 .hero-copy { display: contents; }
 .hero .eyebrow { display: none; }
 .hero-title { grid-area: title; font: 300 clamp(1.9rem, 8.6vw, 3.1rem)/1.05 var(--f-display); letter-spacing: -.03em; color: #fff; text-wrap: balance; }
+.hero-kicker { display: block; margin-bottom: .7em; font: 600 clamp(.78rem, 2.6vw, .95rem)/1.35 var(--f-body); letter-spacing: .06em; text-transform: uppercase; color: var(--orange-lit); text-wrap: balance; }
 .hero-title s { text-decoration: none; color: var(--mute-lit); background: linear-gradient(var(--orange), var(--orange)) no-repeat 0 58% / 100% .08em; animation: strike .9s .55s var(--ease) backwards; }
 @keyframes strike { from { background-size: 0 .08em; } }
 .hero .lead { grid-area: lead; font-size: 1rem; line-height: 1.5; color: #D5DCE1; }
