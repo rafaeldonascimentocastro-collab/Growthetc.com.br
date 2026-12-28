@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+<defs><radialGradient id="g" cx="1" cy="0" r="1"><stop offset="0" stop-color="#DF5D2B" stop-opacity=".32"/><stop offset=".6" stop-color="#DF5D2B" stop-opacity="0"/></radialGradient>
+<pattern id="d" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#FFFFFF" fill-opacity=".08"/></pattern></defs>
+<rect width="1200" height="630" fill="#182933"/><rect width="1200" height="630" fill="url(#d)"/><rect width="1200" height="630" fill="url(#g)"/>
+<polygon points="0,630 520,630 380,0 0,0" fill="#0F1A21" fill-opacity=".55"/>
+<rect x="80" y="96" width="120" height="10" rx="5" fill="#DF5D2B"/>
+<rect x="80" y="140" width="300" height="22" rx="11" fill="#FFFFFF" fill-opacity=".14"/><rect x="80" y="180" width="240" height="22" rx="11" fill="#FFFFFF" fill-opacity=".09"/>
+<g fill="#FFFFFF" fill-opacity=".18">
+<circle cx="120" cy="300" r="14"/><circle cx="190" cy="360" r="14"/><circle cx="110" cy="420" r="14"/><circle cx="250" cy="290" r="14"/><circle cx="270" cy="440" r="14"/><circle cx="180" cy="500" r="14"/><circle cx="330" cy="370" r="14"/><circle cx="340" cy="520" r="14"/>
+</g>
+<g stroke="#FFFFFF" stroke-opacity=".24" stroke-width="5" fill="none" stroke-linecap="round" stroke-dasharray="2 16">
+<path d="M250 290 C480 260 600 300 760 330"/>
+<path d="M330 370 C500 360 620 350 760 340"/>
+<path d="M270 440 C470 470 620 410 760 350"/>
+</g>
+<circle cx="250" cy="290" r="16" fill="#DF5D2B"/><circle cx="330" cy="370" r="16" fill="#DF5D2B"/><circle cx="270" cy="440" r="16" fill="#DF5D2B"/>
+<g fill="none" stroke="#FFFFFF" stroke-width="10">
+<circle cx="880" cy="340" r="170" stroke-opacity=".12"/>
+<circle cx="880" cy="340" r="115" stroke-opacity=".2"/>
+<circle cx="880" cy="340" r="60" stroke-opacity=".32"/>
+</g>
+<circle cx="880" cy="340" r="26" fill="#DF5D2B"/>
+<g stroke="#DF5D2B" stroke-width="10" stroke-linecap="round" fill="none"><path d="M1080 160 L900 322"/><path d="M1080 160 L1040 165 M1080 160 L1075 200"/></g>
+<rect x="630" y="560" width="460" height="10" rx="5" fill="#FFFFFF" fill-opacity=".09"/>
+<rect x="630" y="560" width="210" height="10" rx="5" fill="#DF5D2B"/>
+</svg>
